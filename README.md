@@ -29,7 +29,7 @@ npm install
 ```
 
 ### Environment Variables
-Create a `.env` file in the root directory with your EmailJS credentials:
+Copy `.env.example` to `.env` in the root directory and fill in your EmailJS credentials:
 ```env
 VITE_EMAIL_SERVICE_ID=your_service_id
 VITE_EMAIL_TEMPLATE_ID=your_template_id
